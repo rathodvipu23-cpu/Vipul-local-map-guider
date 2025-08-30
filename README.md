@@ -104,11 +104,11 @@ Local , stranger road , temples, hotels, dhaba, teastall, nasta house, parking, 
         tha. Service bhi achhi thi. Rating ⭐⭐⭐⭐☆
       </p>
     </div>
-  </div>  <div class="container" id="contact">
+  </div>  <div class="container" id="9081507009">
     <div class="card">
-      <h2>Contact Me</h2>
-      <p>Email: <a href="mailto:vipul@example.com">vipul@example.com</a></p>
-      <p>WhatsApp: <a href="https://wa.me/919000000000">+91 90000 00000</a></p>
+      <h2>9081507009 Me</h2>
+      <p>rathodvipu23@gmail.com: <a href="mailto:rathodvipu23@gmail.com">vipul@guider.com</a></p>
+      <p>WhatsApp: <a href="https://wa.me/919081507009">+91 9081507009 </a></p>
     </div>
   </div>  <footer>
     <p>© 2025 Vipul Local Guide | All Rights Reserved</p>
